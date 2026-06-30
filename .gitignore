@@ -1,0 +1,54 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+secrets.*
+credentials*.json
+*.pem
+*.p12
+*.pfx
+*.key
+id_rsa
+id_ed25519
+
+# Python environments, caches, and build output
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local databases, runtime state, and logs
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Personal project-memory and interview material
+interview/
+ontology/
+evals/
+.specify/
+.github/agents/
+.github/prompts/
+.github/copilot-instructions.md
+.github/workflows/project-memory-check.yml
+
+# Superseded local schema drafts
+schema.sql
+schem_postgres.sql
