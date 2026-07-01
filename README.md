@@ -1,4 +1,4 @@
-# GameNight AI
+# Game recommender
 
 A Discord bot that helps a community choose its next multiplayer game. Members
 suggest games, vote with reactions, request recommendations, and provide
